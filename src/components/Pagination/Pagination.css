@@ -1,0 +1,20 @@
+.pagination {
+    display: flex;
+    justify-content:right;
+    margin-top: 10px;
+  }
+  
+  .pagination button {
+    border-radius: 3px;
+    padding: 8px 12px;
+    margin: 0 5px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    cursor: pointer;
+  }
+  
+  .pagination button.active {
+    background-color: blue;
+    color: white;
+  }
+  
